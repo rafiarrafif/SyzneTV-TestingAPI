@@ -1,0 +1,18 @@
+info:
+  name: View Order History
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: localhost:3200/subscribe/order/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4YWRjYjE1OC1kNWUxLTRlMTktODE4My1lM2QwN2E5OTM1YzMiLCJuYW1lIjoiVmxhZGlsZW5hIE1pbGl6w6kiLCJlbWFpbCI6ImxlbmFAbm91bm96LmNvbSIsImlhdCI6MTczODE1ODk2NiwiZXhwIjoxNzM4MTYyNTY2fQ.HmcjB8OoZ-j_ycsNcwUAxcW7nCt7JfjYB8DXSZwbrvk
+  params:
+    - name: token
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4YWRjYjE1OC1kNWUxLTRlMTktODE4My1lM2QwN2E5OTM1YzMiLCJuYW1lIjoiVmxhZGlsZW5hIE1pbGl6w6kiLCJlbWFpbCI6ImxlbmFAbm91bm96LmNvbSIsImlhdCI6MTczODE1ODk2NiwiZXhwIjoxNzM4MTYyNTY2fQ.HmcjB8OoZ-j_ycsNcwUAxcW7nCt7JfjYB8DXSZwbrvk
+      type: query
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,18 @@
+info:
+  name: Get user account info
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: localhost:3200/user/data
+  headers:
+    - name: authToken
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4YWRjYjE1OC1kNWUxLTRlMTktODE4My1lM2QwN2E5OTM1YzMiLCJuYW1lIjoiVmxhZGlsZW5hIE1pbGl6w6kiLCJlbWFpbCI6ImxlbmFAbm91bm96LmNvbSIsImlhdCI6MTczODQ4NjEwNywiZXhwIjoxNzU0MDM4MTA3fQ.vSr-G9j-8qn26nu-84NRkgZZe2kaSrabEFOXEQXUlFU
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,29 @@
+info:
+  name: Create Video Service
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}/internal/video-service/"
+  body:
+    type: json
+    data: |
+      {
+        "name": "Player4Me 720p",
+        "domain": "https://player4me.com/",
+        "logo": "https://player4me.com/assets/logo-Dx6HKiKx.png",
+        "hexColor": "#477fff",
+        "endpointVideo": "https://astofo.4meplayer.live/#:code:",
+        "endpointThumbnail": "https://astofo.4meplayer.live/:code:/poster.png",
+        "endpointDownload": "https://astofo.4meplayer.live/#:code:&dl=1"
+      }
+  auth:
+    type: bearer
+    token: "{{Backend Token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

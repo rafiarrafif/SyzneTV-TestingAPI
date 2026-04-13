@@ -1,0 +1,14 @@
+info:
+  name: User Verification
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}/auth/verification"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

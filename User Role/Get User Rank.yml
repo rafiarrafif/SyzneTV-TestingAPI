@@ -1,0 +1,15 @@
+info:
+  name: Get User Rank
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: localhost:3200/roles/test1282
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

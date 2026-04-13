@@ -1,0 +1,14 @@
+info:
+  name: "[Get] Stream Assets"
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{protocol}}://{{domain}}:{{port}}/assets/stream/img/c48dbcb4-2dbb-43d8-a734-e4238de7762a.webp"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

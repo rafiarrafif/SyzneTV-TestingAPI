@@ -1,0 +1,14 @@
+info:
+  name: Soft Delete
+  type: http
+  seq: 9
+
+http:
+  method: DELETE
+  url: http://localhost:3200/users/NEW_SYSTEM
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

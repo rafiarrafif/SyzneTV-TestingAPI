@@ -1,0 +1,23 @@
+info:
+  name: Bulk Update Thumbnails
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: "{{protocol}}://{{domain}}/internal/episode/update-thumbnails"
+  body:
+    type: json
+    data: |-
+      {
+          "service_reference_id": "019c1efe-19c1-74de-a134-aee360f37d3b"
+      }
+  auth:
+    type: bearer
+    token: "{{Backend Token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

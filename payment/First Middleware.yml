@@ -1,0 +1,19 @@
+info:
+  name: First Middleware
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: localhost:3200/_dev/middleware/3
+  headers:
+    - name: X-Token
+      value: mbahmu
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

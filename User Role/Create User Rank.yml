@@ -1,0 +1,51 @@
+info:
+  name: Create User Rank
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}:{{port}}/users/roles/"
+  headers:
+    - name: x-atmin-conf
+      value: VM
+  body:
+    type: json
+    data: "{\r
+
+      \    \"name\": \"{{name-roles}}\",\r
+
+      \    \"primaryColor\": \"{{primaryColor-roles}}\",\r
+
+      \    \"secondaryColor\": \"{{secondaryColor-roles}}\",\r
+
+      \    \"isSuperadmin\": {{isSuperadmin-roles}},\r
+
+      \    \"canEditMedia\": {{canEditMedia-roles}},\r
+
+      \    \"canManageMedia\": {{canManageMedia-roles}},\r
+
+      \    \"canEditEpisodes\": {{canEditEpisodes-roles}},\r
+
+      \    \"canManageEpisodes\": {{canManageEpisodes-roles}},\r
+
+      \    \"canEditComment\": {{canEditComment-roles}},\r
+
+      \    \"canManageComment\": {{canManageComment-roles}},\r
+
+      \    \"canEditUser\": {{canEditUser-roles}},\r
+
+      \    \"canManageUser\": {{canManageUser-roles}},\r
+
+      \    \"canEditSystem\": {{canEditSystem-roles}},\r
+
+      \    \"canManageSystem\": {{canManageSystem-roles}}\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

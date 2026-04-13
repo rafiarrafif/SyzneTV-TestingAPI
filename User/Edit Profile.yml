@@ -1,0 +1,46 @@
+info:
+  name: Edit Profile
+  type: http
+  seq: 8
+
+http:
+  method: PUT
+  url: localhost:3200/users/
+  body:
+    type: multipart-form
+    data:
+      - name: name
+        type: text
+        value: PAPAE
+        disabled: true
+      - name: username
+        type: text
+        value: NEW_SYSTEM
+        disabled: true
+      - name: email
+        type: text
+        value: new@system2.com
+        disabled: true
+      - name: password
+        type: text
+        value: "12345678"
+        disabled: true
+      - name: avatar
+        type: file
+        value:
+          - /D:/Wallpaper/3e463725-8f5d-4897-9a92-6f431be75984.webp
+          - /D:/Wallpaper/8eMUg9.png
+        disabled: true
+      - name: gender
+        type: text
+        value: male
+        disabled: true
+      - name: commentBackground
+        type: text
+        value: PAPE
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

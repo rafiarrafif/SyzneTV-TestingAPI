@@ -1,0 +1,142 @@
+info:
+  name: Bulk Insert Video
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}/internal/video/bulk-insert"
+  body:
+    type: json
+    data: |
+      {
+        "media_id": "019c1ee0-8694-7f06-9c64-fbe2a5ba0868",
+        "data": [
+          {
+            "episode": 1,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "myg5c4wor7my"
+              }
+            ]
+          },
+          {
+            "episode": 2,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "7c8bvcxes2my"
+              }
+            ]
+          },
+          {
+            "episode": 3,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "wj7nl8ftgu4u"
+              }
+            ]
+          },
+          {
+            "episode": 4,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "30o9nc4pgx7i"
+              }
+            ]
+          },
+          {
+            "episode": 5,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "8qg1gmdvh3u9"
+              }
+            ]
+          },
+          {
+            "episode": 6,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "7x4fr5opfyym"
+              }
+            ]
+          },
+          {
+            "episode": 7,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "ph7shl16yv36"
+              }
+            ]
+          },
+          {
+            "episode": 8,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "0pdk8wonx46u"
+              }
+            ]
+          },
+          {
+            "episode": 9,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "b174g141qqqz"
+              }
+            ]
+          },
+          {
+            "episode": 10,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "2her7vctrwtz"
+              }
+            ]
+          },
+          {
+            "episode": 11,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "imfejbw6i1zm"
+              }
+            ]
+          },
+          {
+            "episode": 12,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "e4ekclt4py57"
+              }
+            ]
+          },
+          {
+            "episode": 13,
+            "videos": [
+              {
+                "service_id": "019c1efe-19c1-74de-a134-aee360f37d3b",
+                "video_code": "xzuidmm9425q"
+              }
+            ]
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{Backend Token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

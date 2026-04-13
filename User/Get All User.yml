@@ -1,0 +1,14 @@
+info:
+  name: Get All User
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: "{{domain}}:{{port}}/users"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

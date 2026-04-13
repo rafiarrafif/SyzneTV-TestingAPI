@@ -1,0 +1,22 @@
+info:
+  name: JWT Sign
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: localhost:3200/_dev/jwt-sign?username=rafi&privilage=admin
+  params:
+    - name: username
+      value: rafi
+      type: query
+    - name: privilage
+      value: admin
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,26 @@
+info:
+  name: "[oAuth] List all available"
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{protocol}}://{{domain}}/auth/providers"
+  headers:
+    - name: access_token
+      value: nahidaa
+      disabled: true
+  params:
+    - name: ""
+      value: ""
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{Backend Token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

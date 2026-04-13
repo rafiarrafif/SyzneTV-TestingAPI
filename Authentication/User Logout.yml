@@ -1,0 +1,23 @@
+info:
+  name: User Logout
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}/auth/logout"
+  headers:
+    - name: Cookie
+      value: auth_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjAxOWM2YzAxLTkxNWYtNzFhMC1iZmNiLWE0MWEwZjY0NmFiZCIsImlzQXV0aGVudGljYXRlZCI6dHJ1ZSwidmFsaWRVbnRpbCI6IjIwMjYtMDgtMTlUMDI6Mjk6MjguMDMxWiIsInVzZXIiOnsiaWQiOiIwMTljM2RjZS0wZjU4LTdlZTgtOThhZi0yYmJjZGFkMDgxY2EiLCJuYW1lIjoiQXJyYWZpZiBLYW5haGF5YSIsImVtYWlsIjoiYXJyYWZpZmthbmFoYXlhQGdtYWlsLmNvbSIsInVzZXJuYW1lIjoiZ29vXzExMTMyMjA0OTU4OTk4OTIwNzcyNyIsImF2YXRhciI6Imh0dHBzOi8vbGgzLmdvb2dsZXVzZXJjb250ZW50LmNvbS9hL0FDZzhvY0piSVJueVpCMmhGOEZESkloVVVKQjVRZEVocFVoVU5xRmtETmRWYkNGbFpNNXl3WlE9czk2LWMiLCJiaXJ0aERhdGUiOm51bGwsImJpb1Byb2ZpbGUiOm51bGwsInByZWZlcmVuY2UiOnsiaWQiOiIwMTljM2RjZS0wZjU4LTdlZTgtOThhZi0yYmJkNGM1ZDQzMWIiLCJ1c2VySWQiOiIwMTljM2RjZS0wZjU4LTdlZTgtOThhZi0yYmJjZGFkMDgxY2EiLCJsYW5nUHJlZmVyZW5jZSI6bnVsbCwiYWR1bHRGaWx0ZXJpbmciOiJoaWRlIiwiYWR1bHRBbGVydCI6InNob3ciLCJ2aWRlb1F1YWxpdHkiOiJRMTA4MCIsInNlcnZpY2VEZWZhdWx0SWQiOm51bGwsImhpZGVDb250cmllcyI6W119fSwiaWF0IjoxNzcxMzM4NTY4LCJleHAiOjE3ODcxMDY1Njh9.-QXrkouNWJjKICZ2ZXAS0BnzP_tHgCF18Jn9AJ5_2ms;
+  body:
+    type: json
+    data: ""
+  auth:
+    type: bearer
+    token: "{{Backend Token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

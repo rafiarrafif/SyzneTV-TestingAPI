@@ -1,0 +1,66 @@
+info:
+  name: Hard Delete User Rank
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: localhost:3200/roles/test1282
+  body:
+    type: multipart-form
+    data:
+      - name: userID
+        type: text
+        value: '"AGUSSUGUS"'
+      - name: name
+        type: text
+        value: test1282
+      - name: primaryColor
+        type: text
+        value: "#A0A0A0"
+      - name: secondaryColor
+        type: text
+        value: "#D9D9D9"
+      - name: pictureImage
+        type: text
+        value: https://rukminim2.flixcart.com/image/850/1000/xif0q/poster/s/q/m/medium-hacker-hd-poster-250gsm-asstore-hkr4-ascollabs-original-imahfzfwngcdnxws.jpeg?q=20&crop=false
+      - name: isSuperadmin
+        type: text
+        value: "false"
+      - name: canEditMedia
+        type: text
+        value: "false"
+      - name: canManageMedia
+        type: text
+        value: "false"
+      - name: canEditEpisodes
+        type: text
+        value: "false"
+      - name: canManageEpisodes
+        type: text
+        value: "false"
+      - name: canEditComment
+        type: text
+        value: "false"
+      - name: canManageComment
+        type: text
+        value: "false"
+      - name: canEditUser
+        type: text
+        value: "false"
+      - name: canManageUser
+        type: text
+        value: "false"
+      - name: canEditSystem
+        type: text
+        value: "false"
+      - name: canManageSystem
+        type: text
+        value: "false"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

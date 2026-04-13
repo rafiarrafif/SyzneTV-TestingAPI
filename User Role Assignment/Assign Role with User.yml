@@ -1,0 +1,23 @@
+info:
+  name: Assign Role with User
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}:{{port}}/role-assignments/assign/"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"userId\": \"039e94b3-c0e4-4ccd-a134-d764e4a26547\",\r
+
+      \    \"roleId\": \"cec6cda7-26ef-4fb7-a342-4272efd19f5c\"\r
+
+      }"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

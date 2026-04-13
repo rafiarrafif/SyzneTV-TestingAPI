@@ -1,0 +1,20 @@
+info:
+  name: Create User Session
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: localhost:3200/user-sessions
+  body:
+    type: multipart-form
+    data:
+      - name: userId
+        type: text
+        value: f3760e6d-3418-44db-8ef8-d5d8daeed4d2
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

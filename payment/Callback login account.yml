@@ -1,0 +1,25 @@
+info:
+  name: Callback login account
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: localhost:3200/auth/google/callback
+  params:
+    - name: code
+      value: 4%2F0ASVgi3LcA_1vp6WZB64epD_BYxdux3AOGnVKVDcTD5yoWu_e8BwxKU2iooDjbWw3vShUFA
+      type: query
+      disabled: true
+  body:
+    type: multipart-form
+    data:
+      - name: code
+        type: text
+        value: 4/0ASVgi3Il3kHEUeX6-mTZcmlzzmhFGZcNRhv3Ho9qkkesi2OmDfD_xxquzI9pXC9bgH9ToQ
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

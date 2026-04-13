@@ -1,0 +1,23 @@
+info:
+  name: Debug
+  type: http
+  seq: 17
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}/debug/login"
+  body:
+    type: json
+    data: |-
+      {
+          "message": "Sigma boys " 
+      }
+  auth:
+    type: bearer
+    token: "{{Backend Token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

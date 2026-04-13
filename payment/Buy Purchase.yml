@@ -1,0 +1,21 @@
+info:
+  name: Buy Purchase
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: localhost:3200/subscribe/gold/checkout/
+  body:
+    type: multipart-form
+    data:
+      - name: token
+        type: text
+        value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4YWRjYjE1OC1kNWUxLTRlMTktODE4My1lM2QwN2E5OTM1YzMiLCJuYW1lIjoiVmxhZGlsZW5hIE1pbGl6w6kiLCJlbWFpbCI6ImxlbmFAbm91bm96LmNvbSIsImlhdCI6MTczODE1ODk2NiwiZXhwIjoxNzM4MTYyNTY2fQ.HmcjB8OoZ-j_ycsNcwUAxcW7nCt7JfjYB8DXSZwbrvk
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

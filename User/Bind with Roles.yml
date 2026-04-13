@@ -1,0 +1,23 @@
+info:
+  name: Bind with Roles
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: localhost:3200/users/bind-role
+  body:
+    type: multipart-form
+    data:
+      - name: userId
+        type: text
+        value: f3760e6d-3418-44db-8ef8-d5d8daeed4d2
+      - name: roleId
+        type: text
+        value: 86d876a6-ab84-426e-87d8-c9c9560ba369
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

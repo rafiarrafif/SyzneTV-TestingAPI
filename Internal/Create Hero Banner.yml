@@ -1,0 +1,31 @@
+info:
+  name: Create Hero Banner
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}/internal/hero-banner"
+  body:
+    type: json
+    data: |-
+      {
+        "isClickable": true,
+        "title": "86 Eighty-Six",
+        "tags": ["Mecha", "Military"],
+        "description": "According to the Republic of San Magnolia, their ongoing war against the Giadian Empire has no casualties—however, that is mere propaganda. While the silver-haired Alba of the Republic's eighty-five sectors live safely behind protective walls, those of different appearances are interned in a secret eighty-sixth faction. Known within the military as the Eighty-Six, they are forced to fight against the Empire's autonomous Legion under the command of the Republican \"Handlers.\"",
+        "buttonContent": "Watch Now",
+        "buttonLink": "https://myanimelist.net/anime/41457/86?q=eighty&cat=anime",
+        "imageUrl": "https://img.uhdpaper.com/image-0/d/thumbnail/86-eighty-six-lena-shin-4k--78.0_d.jpg",
+        "startDate": "2026-03-02T07:26:41.244Z",
+        "endDate": "2026-05-02T07:26:41.244Z"
+      }
+  auth:
+    type: bearer
+    token: "{{Backend Token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,26 @@
+info:
+  name: https://api.cloudflare.com/client/v4/user/tokens/verify
+  type: http
+  seq: 15
+
+http:
+  method: GET
+  url: https://api.cloudflare.com/client/v4/user/tokens/verify
+  headers:
+    - name: Authorization
+      value: Bearer __44_co1GUCSKSdE4J5i2Sygx47T5Gl3z7VJZXfi
+    - name: Content-Type
+      value: application/json
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: "Generated from cURL: curl -X GET \"https://api.cloudflare.com/client/v4/user/tokens/verify\" \\\r
+
+  \     -H \"Authorization: Bearer __44_co1GUCSKSdE4J5i2Sygx47T5Gl3z7VJZXfi\" \\\r
+
+  \     -H \"Content-Type:application/json\""

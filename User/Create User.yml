@@ -1,0 +1,28 @@
+info:
+  name: Create User
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}:{{port}}/users"
+  body:
+    type: json
+    data: "{\r
+
+      \    \"name\": \"{{name-users}}\",\r
+
+      \    \"username\": \"{{username-users}}\",\r
+
+      \    \"email\": \"{{email-users}}\",\r
+
+      \    \"password\": \"{{password-users}}\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

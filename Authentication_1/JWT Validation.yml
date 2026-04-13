@@ -1,0 +1,26 @@
+info:
+  name: JWT Validation
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{protocol}}://{{domain}}/auth/token/validate"
+  headers:
+    - name: access_token
+      value: nahidaa
+  body:
+    type: json
+    data: |-
+      {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFlMTA0MWM1LTZkN2ItNGM3Mi1iYzM4LTM5Y2YzNmNlYzU3ZCIsImlzQXV0aGVudGljYXRlZCI6dHJ1ZSwidmFsaWRVbnRpbCI6IjIwMjYtMDctMjFUMTQ6Mzg6MjUuOTEyWiIsInVzZXIiOnsiaWQiOiI3ZjU3ZGI4MC00NjI4LTQ3NGMtYmJiYy0wNmVjYWJiMzZlNjMiLCJuYW1lIjoiQXJyYWZpZiBLYW5haGF5YSIsImVtYWlsIjoiYXJyYWZpZmthbmFoYXlhQGdtYWlsLmNvbSIsInVzZXJuYW1lIjoiZ29vXzExMTMyMjA0OTU4OTk4OTIwNzcyNyIsImF2YXRhciI6Imh0dHBzOi8vbGgzLmdvb2dsZXVzZXJjb250ZW50LmNvbS9hL0FDZzhvY0piSVJueVpCMmhGOEZESkloVVVKQjVRZEVocFVoVU5xRmtETmRWYkNGbFpNNXl3WlE9czk2LWMiLCJiaXJ0aERhdGUiOm51bGwsImJpb1Byb2ZpbGUiOm51bGwsInByZWZlcmVuY2UiOnsiaWQiOiI3YjZkMmI3MS05NDcxLTQ4ODEtYThjOC1lOGNkOTI1OThhNmQiLCJ1c2VySWQiOiI3ZjU3ZGI4MC00NjI4LTQ3NGMtYmJiYy0wNmVjYWJiMzZlNjMiLCJsYW5nUHJlZmVyZW5jZSI6bnVsbCwiYWR1bHRGaWx0ZXJpbmciOiJoaWRlIiwiYWR1bHRBbGVydCI6InNob3ciLCJ2aWRlb1F1YWxpdHkiOiJRMTA4MCIsInNlcnZpY2VEZWZhdWx0SWQiOm51bGx9fSwiaWF0IjoxNzY4ODc2NzA1LCJleHAiOjE3ODQ2NDQ3MDV9.rtozThU1UB_3eult2YqdRVz5RkMrp7N6m6cm0ZZnG4I"
+      }
+  auth:
+    type: bearer
+    token: "{{Backend Token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
